@@ -583,84 +583,42 @@ body {
 .cv-section {
   position: relative;
   isolation: isolate;
-  overflow: hidden;
   width: 100%;
   min-height: 100vh;
   padding: 90px 4% 75px;
   text-align: center;
   background:
-    radial-gradient(ellipse at 15% 25%, rgba(91, 112, 75, 0.28), transparent 42%),
-    radial-gradient(ellipse at 85% 75%, rgba(112, 105, 75, 0.20), transparent 40%),
-    linear-gradient(135deg, #101710, #0b0d0b 55%, #171810);
+    linear-gradient(rgba(5, 9, 6, 0.78), rgba(5, 9, 6, 0.88)),
+    url("https://images.unsplash.com/photo-1684150781077-f454a1a4476d?auto=format&fit=crop&w=2400&q=85")
+    center center / cover fixed no-repeat;
 }
 
-/* Luz ambiental suave */
-.cv-section::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background:
-    radial-gradient(ellipse at 50% 0%, rgba(180, 170, 130, 0.10), transparent 55%),
-    linear-gradient(120deg, transparent 30%, rgba(120, 140, 100, 0.05), transparent 75%);
-}
-
-.cv-section h2 {
-  font-size: clamp(38px, 5vw, 65px);
-  margin: 15px 0;
-  color: #f2eee7;
-}
-
-.cv-section h2 span {
-  color: #b7a18a;
-}
-
-.cv-section > p:not(.section-number) {
-  color: #c1bdb4;
-  margin-bottom: 30px;
-}
-
-/* DOCUMENTO MÁS GRANDE */
 .cv-container {
   width: 100%;
-  max-width: 1450px;
-  height: 88vh;
-  min-height: 650px;
+  max-width: 1050px;
+  height: 1050px;
   margin: 35px auto;
-  padding: 12px;
-  background: rgba(15, 17, 14, 0.78);
-  border: 1px solid rgba(183, 161, 138, 0.65);
+  padding: 8px;
+  background: rgba(5, 8, 6, 0.88);
+  border: 1px solid rgba(183, 161, 138, 0.75);
   border-radius: 10px;
-  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.55);
   overflow: hidden;
 }
 
 .cv-container iframe {
-  display: block;
   width: 100%;
   height: 100%;
+  display: block;
   border: none;
   border-radius: 5px;
   background: white;
 }
 
-.cv-button {
-  display: inline-block;
-  margin-top: 15px;
-}
-
-/* AJUSTE PARA CELULARES */
 @media (max-width: 700px) {
-  .cv-section {
-    padding: 75px 5% 55px;
-  }
-
   .cv-container {
-    height: 78vh;
-    min-height: 560px;
-    padding: 6px;
-    margin: 25px auto;
+    height: 850px;
+    padding: 5px;
   }
 }
 
