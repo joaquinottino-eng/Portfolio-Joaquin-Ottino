@@ -684,4 +684,142 @@ body {
   }
 }
 
+/* SOBRE MI Y CONTACTO - ESTETICA CINEMATOGRAFICA */
+
+.about-section,
+.contact-section {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: 110px 5%;
+  box-sizing: border-box;
+  background:
+    linear-gradient(rgba(5, 9, 6, 0.80), rgba(5, 9, 6, 0.88)),
+    url("https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2400&q=85")
+    center center / cover no-repeat;
+}
+
+/* TARJETAS */
+.about-card,
+.contact-card {
+  position: relative;
+  max-width: 1150px;
+  margin: auto;
+  padding: 75px;
+  background: rgba(13, 19, 14, 0.82);
+  border: 1px solid rgba(183, 161, 138, 0.65);
+  border-radius: 12px;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(8px);
+}
+
+/* TITULOS */
+.about-card h2,
+.contact-card h2 {
+  color: #f2eee7;
+  font-size: clamp(45px, 7vw, 78px);
+  letter-spacing: -3px;
+  margin: 20px 0 35px;
+}
+
+.about-card h2 span,
+.contact-card h2 span {
+  color: #b7a18a;
+}
+
+/* TEXTOS */
+.about-intro {
+  max-width: 850px;
+  color: #eee9df;
+  font-size: 24px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.about-description,
+.contact-description {
+  max-width: 800px;
+  color: #c4c3b9;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+/* ETIQUETAS */
+.about-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 40px;
+}
+
+.about-tags span {
+  padding: 12px 17px;
+  border: 1px solid #756653;
+  color: #d3c2aa;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+/* CONTACTO */
+.contact-email {
+  display: inline-block;
+  margin-top: 35px;
+  color: #d3bda1;
+  font-size: clamp(16px, 2vw, 22px);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.contact-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.contact-social a {
+  display: inline-block;
+  padding: 14px 25px;
+  color: #eee9df;
+  border: 1px solid #756653;
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+
+.contact-social a:hover {
+  background: #b7a18a;
+  color: #111;
+}
+
+.contact-footer {
+  margin-top: 65px;
+  color: #918d81;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* CELULARES */
+@media (max-width: 700px) {
+  .about-section,
+  .contact-section {
+    padding: 65px 5%;
+  }
+
+  .about-card,
+  .contact-card {
+    padding: 35px 25px;
+  }
+
+  .about-intro {
+    font-size: 19px;
+  }
+
+  .about-description,
+  .contact-description {
+    font-size: 15px;
+  }
+}
+
 
