@@ -846,3 +846,66 @@ body {
   border: 1px solid rgba(183, 161, 138, 0.75) !important;
 }
 
+/* SOBRE MI: BOSQUE Y ARBOLES */
+
+.about-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #101710 !important;
+}
+
+.about-section::before {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  z-index: -1;
+  background:
+    linear-gradient(
+      rgba(5, 9, 6, 0.48),
+      rgba(5, 9, 6, 0.68)
+    ),
+    url("https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2400&q=85")
+    center center / cover no-repeat;
+}
+
+/* CONTACTO: BOSQUE DESENFOCADO */
+
+.contact-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #101710 !important;
+}
+
+.contact-section::before {
+  content: "";
+  position: absolute;
+  inset: -12px;
+  z-index: -2;
+  background:
+    url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=2400&q=85")
+    center center / cover no-repeat;
+  filter: blur(7px);
+  transform: scale(1.04);
+}
+
+.contact-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgba(5, 9, 6, 0.62);
+  pointer-events: none;
+}
+
+/* TARJETAS POR ENCIMA DE LOS FONDOS */
+
+.about-card,
+.contact-card {
+  position: relative;
+  z-index: 1;
+  background: rgba(13, 19, 14, 0.80) !important;
+  border: 1px solid rgba(183, 161, 138, 0.75) !important;
+}
+
