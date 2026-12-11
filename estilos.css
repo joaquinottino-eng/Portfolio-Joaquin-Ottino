@@ -1072,3 +1072,29 @@ body {
   border: 1px solid rgba(183, 161, 138, 0.75) !important;
 }
 
+/* AJUSTE DEFINITIVO DEL TEXTO DE CONTACTO */
+
+#contacto .contact-card .contact-description {
+  font-size: 23px !important;
+  line-height: 1.9 !important;
+  max-width: 950px !important;
+  color: #e2ded5 !important;
+  font-weight: 400 !important;
+  margin-top: 25px !important;
+  margin-bottom: 25px !important;
+}
+
+#contacto .contact-card .contact-email {
+  font-size: 26px !important;
+}
+
+@media (max-width: 700px) {
+  #contacto .contact-card .contact-description {
+    font-size: 19px !important;
+  }
+
+  #contacto .contact-card .contact-email {
+    font-size: 19px !important;
+  }
+}
+
