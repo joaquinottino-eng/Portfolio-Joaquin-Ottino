@@ -1012,3 +1012,63 @@ body {
   border: 1px solid rgba(183, 161, 138, 0.75) !important;
 }
 
+/* =====================================
+   FONDOS DEFINITIVOS: SOBRE MI Y CONTACTO
+   ===================================== */
+
+/* SOBRE MI: BOSQUE CON ARBOLES */
+
+.about-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: none !important;
+}
+
+.about-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(
+      rgba(4, 8, 5, 0.48),
+      rgba(4, 8, 5, 0.68)
+    ),
+    url("fondo-sobre-mi.jpg") center center / cover no-repeat;
+}
+
+/* CONTACTO: NATURALEZA DESENFOCADA */
+
+.contact-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: none !important;
+}
+
+.contact-section::before {
+  content: "";
+  position: absolute;
+  inset: -10px;
+  z-index: -1;
+  background:
+    linear-gradient(
+      rgba(4, 8, 5, 0.45),
+      rgba(4, 8, 5, 0.65)
+    ),
+    url("fondo-contacto.jpg") center center / cover no-repeat;
+  filter: blur(7px);
+  transform: scale(1.03);
+}
+
+/* TARJETAS */
+
+.about-card,
+.contact-card {
+  position: relative;
+  z-index: 1;
+  background: rgba(10, 15, 11, 0.80) !important;
+  border: 1px solid rgba(183, 161, 138, 0.75) !important;
+}
+
