@@ -189,3 +189,165 @@
     font-size: 8px;
   }
 }
+
+/* SECCIONES DEL PORTFOLIO */
+
+.section-number {
+  color: #b7a18a;
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+.projects,
+.cv-section,
+.about-section,
+.contact-section {
+  background: #080808;
+  color: white;
+  padding: 100px 8%;
+}
+
+.section-heading h2,
+.cv-section h2,
+.about-section h2,
+.contact-section h2 {
+  font-size: clamp(36px, 6vw, 65px);
+  letter-spacing: -2px;
+  margin-bottom: 18px;
+}
+
+.section-heading h2 span,
+.cv-section h2 span,
+.about-section h2 span,
+.contact-section h2 span {
+  color: #b7a18a;
+}
+
+.section-heading > p:last-child,
+.cv-section > p:not(.section-number),
+.about-section > p:not(.section-number),
+.contact-section > p:not(.section-number) {
+  color: #aaa;
+  line-height: 1.7;
+}
+
+/* GALERIA */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 35px;
+  margin-top: 55px;
+}
+
+.project-card {
+  min-width: 0;
+}
+
+.project-card video,
+.video-container {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #181818;
+  object-fit: cover;
+}
+
+.video-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.project-card h3 {
+  font-size: 17px;
+  letter-spacing: 2px;
+  margin-top: 18px;
+}
+
+.project-card p {
+  color: #999;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+/* CURRICULUM */
+
+.cv-container {
+  width: 100%;
+  max-width: 850px;
+  aspect-ratio: 0.707 / 1;
+  margin: 45px auto 30px;
+  background: #fff;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.cv-container iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.cv-button,
+.contact-links a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  border: 1px solid #b7a18a;
+  padding: 16px 25px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.cv-button:hover,
+.contact-links a:hover {
+  background: #b7a18a;
+  color: #080808;
+}
+
+/* SOBRE MI */
+
+.about-section {
+  background: #111;
+}
+
+.about-section > p:not(.section-number) {
+  max-width: 700px;
+  font-size: 18px;
+}
+
+/* CONTACTO */
+
+.contact-section {
+  min-height: 350px;
+}
+
+.contact-links {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+/* CELULARES */
+
+@media (max-width: 650px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projects,
+  .cv-section,
+  .about-section,
+  .contact-section {
+    padding: 70px 6%;
+  }
+
+  .cv-container {
+    width: 100%;
+  }
+}
+
