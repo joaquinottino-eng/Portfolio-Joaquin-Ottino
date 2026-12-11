@@ -273,37 +273,51 @@
 
 /* CURRICULUM */
 
+
+/* CURRICULUM - DISEÑO PREMIUM */
+
+.cv-section {
+  padding: 110px 7%;
+  background: #0b0b0b;
+  text-align: center;
+}
+
 .cv-container {
   width: 100%;
-  max-width: 850px;
-  aspect-ratio: 0.707 / 1;
-  margin: 45px auto 30px;
-  background: #fff;
+  max-width: 1050px;
+  height: min(1050px, 85vh);
+  min-height: 750px;
+  margin: 55px auto 30px;
+  padding: 12px;
+  background: linear-gradient(145deg, #29241f, #111);
+  border: 1px solid #756653;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0,0,0,.5);
   overflow: hidden;
-  border-radius: 4px;
 }
 
 .cv-container iframe {
+  display: block;
   width: 100%;
   height: 100%;
   border: none;
+  border-radius: 5px;
+  background: white;
 }
 
-.cv-button,
-.contact-links a {
+.cv-button {
   display: inline-block;
-  color: white;
-  text-decoration: none;
+  margin-top: 20px;
+  padding: 17px 30px;
   border: 1px solid #b7a18a;
-  padding: 16px 25px;
-  font-size: 11px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 12px;
   letter-spacing: 2px;
-  margin-top: 15px;
-  transition: 0.3s;
+  transition: .3s;
 }
 
-.cv-button:hover,
-.contact-links a:hover {
+.cv-button:hover {
   background: #b7a18a;
   color: #080808;
 }
