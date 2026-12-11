@@ -823,3 +823,26 @@ body {
 }
 
 
+/* FONDO DE BOSQUE PARA SOBRE MI Y CONTACTO */
+
+.about-section,
+.contact-section {
+  background-color: #101710 !important;
+  background-image:
+    linear-gradient(
+      rgba(5, 9, 6, 0.48),
+      rgba(5, 9, 6, 0.62)
+    ),
+    url("https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2400&q=85") !important;
+  background-position: center center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  background-attachment: scroll !important;
+}
+
+.about-card,
+.contact-card {
+  background: rgba(13, 19, 14, 0.78) !important;
+  border: 1px solid rgba(183, 161, 138, 0.75) !important;
+}
+
