@@ -1142,3 +1142,49 @@ body {
   color: #aaa69e;
 }
 
+/* FONDO INDUSTRIAL PARA MIS TRABAJOS */
+
+#trabajos.projects {
+  position: relative !important;
+  isolation: isolate;
+  overflow: hidden;
+  background: #292929 !important;
+}
+
+#trabajos.projects::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(
+      rgba(8, 9, 10, 0.48),
+      rgba(8, 9, 10, 0.72)
+    ),
+    url("./fondo-taller.jpg") center center / cover no-repeat;
+}
+
+/* CONTENIDO POR ENCIMA DEL FONDO */
+
+#trabajos .section-heading,
+#trabajos .project-grid {
+  position: relative;
+  z-index: 1;
+}
+
+#trabajos .project-card {
+  background: rgba(15, 16, 17, 0.88);
+  border: 1px solid rgba(183, 161, 138, 0.5);
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.45);
+}
+
+#trabajos .section-heading h2,
+#trabajos .project-card h3 {
+  color: #f0eee9;
+}
+
+#trabajos .section-heading p,
+#trabajos .project-card p {
+  color: #c4c0b8;
+}
+
