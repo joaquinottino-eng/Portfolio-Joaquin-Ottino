@@ -909,3 +909,43 @@ body {
   border: 1px solid rgba(183, 161, 138, 0.75) !important;
 }
 
+/* SOBRE MI: BOSQUE VISIBLE */
+.about-section {
+  position: relative !important;
+  isolation: isolate;
+  background:
+    linear-gradient(rgba(4, 8, 5, 0.48), rgba(4, 8, 5, 0.68)),
+    url("https://img2.akspic.ru/crops/3/1/0/6/46013/46013-ekosistema-svet-el_elovyj_les-chernyj_les-peyzash-2048x1365.jpg")
+    center center / cover no-repeat !important;
+}
+
+/* CONTACTO: BOSQUE DESENFOCADO */
+.contact-section {
+  position: relative !important;
+  isolation: isolate;
+  overflow: hidden;
+  background: #101710 !important;
+}
+
+.contact-section::before {
+  content: "";
+  position: absolute;
+  inset: -10px;
+  z-index: -1;
+  background:
+    linear-gradient(rgba(4, 8, 5, 0.45), rgba(4, 8, 5, 0.65)),
+    url("https://img2.akspic.ru/crops/3/1/0/6/46013/46013-ekosistema-svet-el_elovyj_les-chernyj_les-peyzash-2048x1365.jpg")
+    center center / cover no-repeat;
+  filter: blur(9px);
+  transform: scale(1.04);
+}
+
+/* TARJETAS */
+.about-card,
+.contact-card {
+  position: relative;
+  z-index: 1;
+  background: rgba(10, 15, 11, 0.78) !important;
+  border: 1px solid rgba(183, 161, 138, 0.75) !important;
+}
+
