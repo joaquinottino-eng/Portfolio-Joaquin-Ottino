@@ -1098,3 +1098,47 @@ body {
   }
 }
 
+/* =================================
+   MIS TRABAJOS - ESTETICA DE TALLER
+   ================================= */
+
+#trabajos.projects {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      rgba(8, 9, 10, 0.68),
+      rgba(8, 9, 10, 0.82)
+    ),
+    url("fondo-taller.jpg") center center / cover no-repeat !important;
+  padding: 110px 7%;
+}
+
+/* TARJETAS DE LOS PROYECTOS */
+
+#trabajos .project-card {
+  background: rgba(15, 16, 17, 0.88);
+  border: 1px solid rgba(183, 161, 138, 0.45);
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(5px);
+}
+
+/* TITULOS Y TEXTOS */
+
+#trabajos .section-heading h2 {
+  color: #f0eee9;
+}
+
+#trabajos .section-heading p {
+  color: #c4c0b8;
+}
+
+#trabajos .project-card h3 {
+  color: #eee9df;
+}
+
+#trabajos .project-card p {
+  color: #aaa69e;
+}
+
