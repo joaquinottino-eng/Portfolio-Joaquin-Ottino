@@ -3,7 +3,7 @@
 <html lang="es">
 
 <head>
-
+<link rel="stylesheet" href="style.css">
   <meta charset="UTF-8">
 
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,21 +16,63 @@
 
 <body>
 
-  <main>
 
-    <article class="noticia">
+<body>
 
-      <h1>JOAQUIN OTTINO</h1>
+  <section class="hero" id="inicio">
 
-      <p class="entradilla">En esta pagina voy a publicar mis realizaciones audiovisuales como estudiante de la licenciatura en comunicacion audiovisual
-      .</p>
-<h2>Realizador audiovisual</h2>
+    <!-- VIDEO DE FONDO -->
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="portada.mp4" type="video/mp4">
+    </video>
 
-<h3>Mis trabajos</h3>
-      
-    </article>
+    <!-- CAPA OSCURA -->
+    <div class="hero-overlay"></div>
 
-  </main>
+    <!-- NAVEGACION -->
+    <nav class="navbar">
+      <a href="#inicio" class="logo">JOAQUÍN OTTINO.</a>
+
+      <div class="nav-links">
+        <a href="#inicio">INICIO</a>
+        <a href="#trabajos">PROYECTOS</a>
+      </div>
+    </nav>
+
+    <!-- PRESENTACION -->
+    <div class="hero-content">
+
+      <p class="eyebrow">PORTFOLIO AUDIOVISUAL</p>
+
+      <h1>JOAQUÍN<br>OTTINO<span>.</span></h1>
+
+      <h2>REALIZADOR AUDIOVISUAL</h2>
+
+      <p class="hero-description">
+        Historias contadas a través de imágenes y sonidos.
+      </p>
+
+      <a href="#trabajos" class="hero-button">
+        VER MIS TRABAJOS →
+      </a>
+
+    </div>
+
+    <div class="hero-footer">
+      <span>URUGUAY / ESPAÑA</span>
+      <span>© 2026 JOAQUÍN OTTINO</span>
+    </div>
+
+  </section>
+
+  <!-- SECCION DE PROYECTOS -->
+  <section id="trabajos" class="projects">
+    <h2>MIS TRABAJOS<span>.</span></h2>
+    <p>Una selección de mis realizaciones audiovisuales.</p>
+  </section>
+
+</body>
+
 
 </body>
 
