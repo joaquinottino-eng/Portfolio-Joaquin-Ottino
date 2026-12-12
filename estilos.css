@@ -1213,3 +1213,31 @@ body {
   height: 100%;
   border: 0;
 }
+
+/* Recuperar fondo de la sección Currículum */
+#cv.cv-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: none !important;
+}
+
+#cv.cv-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+        linear-gradient(
+            rgba(4, 8, 5, 0.55),
+            rgba(4, 8, 5, 0.70)
+        ),
+        url("./fondo-sobre-mi.jpg") center center / cover no-repeat;
+}
+
+/* Mantener el currículum por encima del fondo */
+#cv .cv-container {
+    position: relative;
+    z-index: 1;
+    background: transparent;
+}
