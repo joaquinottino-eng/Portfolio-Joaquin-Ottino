@@ -1236,3 +1236,27 @@ body {
 }
 
 /* Mantener el currículum por encima del fondo */
+.cv-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.cv-buttons a {
+  display: inline-block;
+  padding: 14px 24px;
+  border: 1px solid #b7a18a;
+  color: #e8e2d9;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 2px;
+  transition: all 0.3s ease;
+}
+
+.cv-buttons a:hover {
+  background: #b7a18a;
+  color: #111;
+}
