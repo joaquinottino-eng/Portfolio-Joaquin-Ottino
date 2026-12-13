@@ -1236,21 +1236,3 @@ body {
 }
 
 /* Mantener el currículum por encima del fondo */
-#cv .cv-container {
-    position: relative;
-    z-index: 1;
-    background: transparent;
-}
-.video-container {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-}
-
-.video-container iframe {
-  width: 100%;
-  height: 100%;
-  border: none;
-  display: block;
-}
