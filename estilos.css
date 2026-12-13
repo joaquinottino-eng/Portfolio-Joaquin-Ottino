@@ -423,7 +423,19 @@
   color: #eee;
   margin-bottom: 20px;
 }
+/* JUSTIFICAR TEXTO DE SOBRE MÍ */
 
+#sobre-mi .about-intro,
+#sobre-mi .about-description {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Mantener el título centrado */
+#sobre-mi h2,
+#sobre-mi .section-number {
+  text-align: center;
+}
 .about-description,
 .contact-description {
   max-width: 750px;
