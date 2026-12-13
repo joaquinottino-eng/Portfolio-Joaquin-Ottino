@@ -1267,7 +1267,32 @@ body {
   letter-spacing: 2px;
   transition: all 0.3s ease;
 }
+/* SOBRE MÍ: TEXTO JUSTIFICADO Y MEJOR CENTRADO */
 
+#sobre-mi .about-intro,
+#sobre-mi .about-description {
+  width: 100%;
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Separación entre párrafos */
+#sobre-mi .about-intro {
+  margin-bottom: 25px;
+}
+
+#sobre-mi .about-description {
+  margin-top: 20px;
+}
+
+/* Ajuste de la tarjeta */
+#sobre-mi .about-card {
+  padding-left: clamp(35px, 8vw, 110px);
+  padding-right: clamp(35px, 8vw, 110px);
+}
 .cv-buttons a:hover {
   background: #b7a18a;
   color: #111;
