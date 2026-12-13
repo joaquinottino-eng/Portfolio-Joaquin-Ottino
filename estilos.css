@@ -1326,3 +1326,32 @@ body {
   flex-wrap: wrap;
   gap: 15px;
 }
+/* CENTRAR ETIQUETAS DE SOBRE MÍ */
+#sobre-mi .about-tags {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+  margin: 40px auto 0;
+}
+
+/* CENTRAR BOTONES DE CONTACTO */
+#contacto .contact-social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  width: 100%;
+  margin: 30px auto 0;
+}
+
+/* ASEGURAR QUE LOS BOTONES CONSERVEN SU TAMAÑO */
+#sobre-mi .about-tags span,
+#contacto .contact-social a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
