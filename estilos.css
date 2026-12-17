@@ -1364,3 +1364,23 @@ body {
   padding: 0 !important;
   border: 0 !important;
 }
+/* ELIMINAR LÍNEA BLANCA SOBRE LA PORTADA */
+
+html,
+body {
+  margin: 0 !important;
+  padding: 0 !important;
+  background: #080d09 !important;
+}
+
+#inicio.hero {
+  margin-top: 0 !important;
+  border-top: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.hero-video {
+  display: block;
+}
