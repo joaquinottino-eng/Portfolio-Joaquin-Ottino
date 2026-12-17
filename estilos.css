@@ -1355,3 +1355,12 @@ body {
   justify-content: center;
   align-items: center;
 }
+
+/* ELIMINAR MARGEN BLANCO DE LA PÁGINA */
+
+html,
+body {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
